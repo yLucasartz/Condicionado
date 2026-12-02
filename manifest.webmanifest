@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Ar em Dia — Manutenção de Ar-Condicionado",
+  "short_name": "Ar em Dia",
+  "description": "Ordens de serviço, checklist, fotos e relatórios em PDF para manutenção de ar-condicionado. Funciona sem internet.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F3F0",
+  "theme_color": "#0A5E8C",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Nova OS", "short_name": "Nova OS", "url": "./#/os/nova", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Ordens de serviço", "short_name": "Ordens", "url": "./#/os", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
